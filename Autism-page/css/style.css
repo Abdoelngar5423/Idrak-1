@@ -1,0 +1,121 @@
+* {
+  padding: 0;
+  margin: 0;
+  -webkit-box-sizing: border-box;
+  -moz-box-sizing: border-box;
+  -ms-box-sizing: border-box;
+  box-sizing: border-box;
+}
+html {
+  scroll-behavior: smooth;
+}
+body {
+  font-family: "Cairo", sans-serif;
+  direction: rtl;
+}
+ul {
+  list-style: none;
+}
+a {
+  text-decoration: none;
+}
+/* ========================================== As A Componenet ======================================== */
+.title {
+  background-color: #eee;
+  margin-top: 50px;
+  padding: 15px;
+}
+.title h2{
+  text-align: center;
+  font-size: 45px;
+  font-weight: bold;
+  color: #154D71;
+}
+@media (max-width: 767px) {
+  .title h2 {
+    font-size: 30px;
+    line-height: 1.8;
+  }
+}
+.info {
+  padding: 30px 30px;
+}
+ul li{
+  margin-top: 20px;
+  font-weight: bold;
+  font-size: 20px;
+}
+@media (max-width: 767px) {
+  ul li {
+    font-size: 18px;
+    line-height: 1.8;
+  }
+}
+/* ========================================== As A Componenet ======================================== */
+/* ========================================== Start navbar ======================================== */
+.navbar {
+  direction: rtl;
+  background: #154e71a0;
+}
+.navbar-brand {
+  font-weight: bold;
+}
+.offcanvas {
+  color: #154D71 ;
+}
+.offcanvas-title {
+  font-weight: bold;
+  font-size: 30px;
+}
+.nav-item .nav-link {
+  font-weight: bold;
+  color: #000000;
+}
+/* ========================================== End navbar ======================================== */
+/* ========================================== Start Reasons ======================================== */
+.reasons dl dt {
+  font-size: 25px;
+  margin-bottom: 15px;
+  color: #1C6EA4;
+}
+.reasons dl dt:not(:first-child) {
+  margin-top: 30px;
+}
+.reasons dl dd {
+  font-size: 18px;
+}
+/* ========================================== End Reasons ======================================== */
+/* ========================================== Start Important ======================================== */
+.important .info p {
+  font-size: 22px;
+  font-weight: bold;
+  line-height: 1.8;
+  color: #1C6EA4;
+}
+@media (max-width: 767px) {
+  .important .info p {
+    font-size: 20px;
+  }
+}
+/* ========================================== End Important ======================================== */
+/* ========================================== Start Footer ======================================== */
+footer {
+  text-align: center;
+  background-color: #154D71;
+  height: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+footer p {
+  color: #eee;
+  font-weight: bold;
+  font-size: 20px;
+  margin-top: 10px;
+}
+@media (max-width: 767px) {
+  footer p {
+font-size: 17px;
+  }
+}
+/* ========================================== End Footer ======================================== */
